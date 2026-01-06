@@ -10,7 +10,7 @@ class CategoryCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       elevation: 4,
-      shadowColor: Colors.orange.withOpacity(0.2),
+      shadowColor: Colors.red.withOpacity(0.2),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       child: InkWell(
         borderRadius: BorderRadius.circular(20),
@@ -28,8 +28,8 @@ class CategoryCard extends StatelessWidget {
                   height: 96,
                   fit: BoxFit.cover,
                   placeholder: (_, __) => Container(
-                    color: Colors.orange.shade100,
-                    child: const Icon(Icons.restaurant_menu, color: Colors.orange, size: 40),
+                    color: Colors.red.shade100,
+                    child: const Icon(Icons.restaurant_menu, color: Colors.red, size: 40),
                   ),
                 ),
               ),

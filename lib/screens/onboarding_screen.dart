@@ -40,7 +40,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               gradient: LinearGradient(
                 begin: Alignment.topCenter,
                 end: Alignment.bottomCenter,
-                colors: [Colors.orange.shade100, Colors.orange.shade50],
+                colors: [Colors.red.shade100, Colors.red.shade50],
               ),
             ),
           ),
@@ -53,7 +53,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     onPressed: widget.onFinish,
                     child: Text(
                       'Skip',
-                      style: TextStyle(color: Colors.orange.shade800, fontWeight: FontWeight.w600),
+                      style: TextStyle(color: Colors.red.shade800, fontWeight: FontWeight.w600),
                     ),
                   ),
                 ),
@@ -76,7 +76,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         height: 10,
                         width: _currentPage == index ? 28 : 10,
                         decoration: BoxDecoration(
-                          color: _currentPage == index ? Colors.orange : Colors.orange.withOpacity(0.3),
+                          color: _currentPage == index ? Colors.red : Colors.red.withOpacity(0.3),
                           borderRadius: BorderRadius.circular(12),
                         ),
                       ),
@@ -101,7 +101,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         }
                       },
                       style: FilledButton.styleFrom(
-                        backgroundColor: Colors.orange,
+                        backgroundColor: Colors.red,
                         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                       ),
                       child: Text(
@@ -141,7 +141,7 @@ class _OnboardingPage extends StatelessWidget {
             title,
             style: Theme.of(context).textTheme.headlineMedium?.copyWith(
                   fontWeight: FontWeight.bold,
-                  color: Colors.orange.shade900,
+                  color: Colors.red.shade900,
                 ),
             textAlign: TextAlign.center,
           ),

@@ -108,7 +108,7 @@ class _ExploreScreenState extends ConsumerState<ExploreScreen> {
                             label: const Text('All'),
                             selected: selectedCategory == null,
                             onSelected: (_) => ref.read(selectedCategoryProvider.notifier).state = null,
-                            selectedColor: Colors.orange.shade400,
+                            selectedColor: Colors.red.shade400,
                             checkmarkColor: Colors.white,
                             backgroundColor: Colors.grey.shade200,
                             labelStyle: TextStyle(
@@ -125,7 +125,7 @@ class _ExploreScreenState extends ConsumerState<ExploreScreen> {
                                 label: Text(category.category),
                                 selected: isSelected,
                                 onSelected: (_) => ref.read(selectedCategoryProvider.notifier).state = category.category,
-                                selectedColor: Colors.orange.shade400,
+                                selectedColor: Colors.red.shade400,
                                 checkmarkColor: Colors.white,
                                 backgroundColor: Colors.grey.shade200,
                                 labelStyle: TextStyle(

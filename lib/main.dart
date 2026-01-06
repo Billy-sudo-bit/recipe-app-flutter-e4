@@ -19,7 +19,7 @@ class RecipeFinderApp extends StatelessWidget {
       title: 'Recipe Finder',
       theme: ThemeData(
         useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.orange),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.red),
         appBarTheme: const AppBarTheme(elevation: 0),
       ),
       home: const MainApp(),

@@ -18,8 +18,8 @@ class HomeScreen extends ConsumerWidget {
       appBar: AppBar(
         title: const Text('🍳 Recipe Finder'),
         elevation: 0,
-        backgroundColor: Theme.of(context).colorScheme.surface,
-        foregroundColor: Theme.of(context).colorScheme.onSurface,
+        backgroundColor: Colors.red,
+        foregroundColor: Colors.white,
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.only(bottom: 24),
@@ -99,7 +99,7 @@ class HomeScreen extends ConsumerWidget {
                       const SizedBox(height: 16),
                       Card(
                         elevation: 8,
-                        shadowColor: Colors.orange.withOpacity(0.3),
+                        shadowColor: Colors.red.withOpacity(0.3),
                         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
                         child: ClipRRect(
                           borderRadius: BorderRadius.circular(24),

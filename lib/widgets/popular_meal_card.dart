@@ -18,7 +18,7 @@ class PopularMealCard extends StatelessWidget {
       },
       child: Card(
         elevation: 6,
-        shadowColor: Colors.orange.withOpacity(0.25),
+        shadowColor: Colors.red.withOpacity(0.25),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
         child: ClipRRect(
           borderRadius: BorderRadius.circular(20),
@@ -53,7 +53,7 @@ class PopularMealCard extends StatelessWidget {
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
                   decoration: BoxDecoration(
-                    color: Colors.orange,
+                    color: Colors.red,
                     borderRadius: BorderRadius.circular(12),
                     boxShadow: [
                       BoxShadow(
@@ -97,7 +97,7 @@ class PopularMealCard extends StatelessWidget {
                     Text(
                       meal.category,
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                            color: Colors.orange.shade200,
+                            color: Colors.red.shade200,
                           ),
                     ),
                   ],

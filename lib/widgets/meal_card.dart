@@ -73,7 +73,7 @@ class MealCard extends StatelessWidget {
                     const SizedBox(height: 8),
                     Row(
                       children: [
-                        _buildTag(context, meal.category, Colors.orange),
+                        _buildTag(context, meal.category, Colors.red),
                         const SizedBox(width: 8),
                         _buildTag(context, meal.area, Colors.blue),
                       ],

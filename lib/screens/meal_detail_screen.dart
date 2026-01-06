@@ -114,13 +114,13 @@ class _MealDetailScreenState extends ConsumerState<MealDetailScreen> {
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                         decoration: BoxDecoration(
-                          color: Colors.orange.withOpacity(0.15),
+                          color: Colors.red.withOpacity(0.15),
                           borderRadius: BorderRadius.circular(12),
                         ),
                         child: Text(
                           '🏷️ ${widget.meal.category}',
                           style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                            color: Colors.orange,
+                            color: Colors.red,
                           ),
                         ),
                       ),
@@ -145,7 +145,7 @@ class _MealDetailScreenState extends ConsumerState<MealDetailScreen> {
                     width: double.infinity,
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
-                      color: Colors.orange.shade50,
+                      color: Colors.red.shade50,
                       borderRadius: BorderRadius.circular(16),
                     ),
                     child: Column(
@@ -166,7 +166,7 @@ class _MealDetailScreenState extends ConsumerState<MealDetailScreen> {
                                   width: 8,
                                   height: 8,
                                   decoration: BoxDecoration(
-                                    color: Colors.orange,
+                                    color: Colors.red,
                                     borderRadius: BorderRadius.circular(4),
                                   ),
                                 ),
