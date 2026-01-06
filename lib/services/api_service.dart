@@ -3,7 +3,7 @@ import 'package:recipe_app_flutter/models/meal_model.dart';
 
 class ApiService {
   static const String baseUrl = 'https://meal-db-sandy.vercel.app';
-  static const String dbGuid = '868bbde8-6789-40d5-a6cf-ab9185cf1926';
+  static const String dbGuid = '3d19317f-e0d0-4cb1-b6f7-8b61804d9501';
   
   final Dio _dio;
 
